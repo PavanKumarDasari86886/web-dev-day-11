@@ -170,10 +170,10 @@ GitHub:
 https://github.com/PavanKumarDasari86886
 
 LinkedIn:
-(Add your LinkedIn URL)
+https://www.linkedin.com/in/dlakpavankumar/
 
 Email:
-(Add your Email)
+dasarilakpavankumar@gmail.com
 
 ---
 
